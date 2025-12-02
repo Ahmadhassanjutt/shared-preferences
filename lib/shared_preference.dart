@@ -10,7 +10,7 @@ class SharedPreference extends StatefulWidget {
 
 class _SharedPreferenceState extends State<SharedPreference> {
   String name = "";
-  int age = 0;
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
